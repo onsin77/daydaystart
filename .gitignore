@@ -1,0 +1,11 @@
+# build output
+bin/
+obj/
+dist/
+*.user
+.vs/
+
+# local artifacts
+selftest-result.txt
+*.log
+*.tmp
